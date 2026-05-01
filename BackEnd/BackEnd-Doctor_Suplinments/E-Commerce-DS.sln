@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35707.178
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DietarySupplements_APIs", "DietarySupplements_APIs\DietarySupplements_APIs.csproj", "{BE5DDD8B-D22A-457E-B73D-AC5EBA06BC01}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DietarySupplements_BusinessLayer", "DietarySupplements_BusinessLayer\DietarySupplements_BusinessLayer.csproj", "{085E6057-FAB2-4325-BCC6-ABD7262CC60E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DietarySupplements_DataAccessLayer", "DietarySupplements_DataAccessLayer\DietarySupplements_DataAccessLayer.csproj", "{BB49E77D-AA45-4282-AD2D-250E8E0067AF}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BE5DDD8B-D22A-457E-B73D-AC5EBA06BC01}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BE5DDD8B-D22A-457E-B73D-AC5EBA06BC01}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BE5DDD8B-D22A-457E-B73D-AC5EBA06BC01}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BE5DDD8B-D22A-457E-B73D-AC5EBA06BC01}.Release|Any CPU.Build.0 = Release|Any CPU
+		{085E6057-FAB2-4325-BCC6-ABD7262CC60E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{085E6057-FAB2-4325-BCC6-ABD7262CC60E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{085E6057-FAB2-4325-BCC6-ABD7262CC60E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{085E6057-FAB2-4325-BCC6-ABD7262CC60E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BB49E77D-AA45-4282-AD2D-250E8E0067AF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BB49E77D-AA45-4282-AD2D-250E8E0067AF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BB49E77D-AA45-4282-AD2D-250E8E0067AF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BB49E77D-AA45-4282-AD2D-250E8E0067AF}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

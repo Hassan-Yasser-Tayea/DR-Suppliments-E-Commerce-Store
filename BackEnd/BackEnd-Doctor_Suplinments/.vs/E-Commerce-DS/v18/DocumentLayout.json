@@ -1,0 +1,437 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\prohy\\OneDrive\\Desktop\\DrSupliments_updated_6Desc\\BackEnd-Doctor_Suplinments\\BackEnd-Doctor_Suplinments\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BB49E77D-AA45-4282-AD2D-250E8E0067AF}|DietarySupplements_DataAccessLayer\\DietarySupplements_DataAccessLayer.csproj|c:\\users\\prohy\\onedrive\\desktop\\drsupliments_updated_6desc\\backend-doctor_suplinments\\backend-doctor_suplinments\\dietarysupplements_dataaccesslayer\\logindata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB49E77D-AA45-4282-AD2D-250E8E0067AF}|DietarySupplements_DataAccessLayer\\DietarySupplements_DataAccessLayer.csproj|solutionrelative:dietarysupplements_dataaccesslayer\\logindata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{085E6057-FAB2-4325-BCC6-ABD7262CC60E}|DietarySupplements_BusinessLayer\\DietarySupplements_BusinessLayer.csproj|c:\\users\\prohy\\onedrive\\desktop\\drsupliments_updated_6desc\\backend-doctor_suplinments\\backend-doctor_suplinments\\dietarysupplements_businesslayer\\orderdetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{085E6057-FAB2-4325-BCC6-ABD7262CC60E}|DietarySupplements_BusinessLayer\\DietarySupplements_BusinessLayer.csproj|solutionrelative:dietarysupplements_businesslayer\\orderdetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{085E6057-FAB2-4325-BCC6-ABD7262CC60E}|DietarySupplements_BusinessLayer\\DietarySupplements_BusinessLayer.csproj|c:\\users\\prohy\\onedrive\\desktop\\drsupliments_updated_6desc\\backend-doctor_suplinments\\backend-doctor_suplinments\\dietarysupplements_businesslayer\\couponservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{085E6057-FAB2-4325-BCC6-ABD7262CC60E}|DietarySupplements_BusinessLayer\\DietarySupplements_BusinessLayer.csproj|solutionrelative:dietarysupplements_businesslayer\\couponservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{085E6057-FAB2-4325-BCC6-ABD7262CC60E}|DietarySupplements_BusinessLayer\\DietarySupplements_BusinessLayer.csproj|c:\\users\\prohy\\onedrive\\desktop\\drsupliments_updated_6desc\\backend-doctor_suplinments\\backend-doctor_suplinments\\dietarysupplements_businesslayer\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{085E6057-FAB2-4325-BCC6-ABD7262CC60E}|DietarySupplements_BusinessLayer\\DietarySupplements_BusinessLayer.csproj|solutionrelative:dietarysupplements_businesslayer\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE5DDD8B-D22A-457E-B73D-AC5EBA06BC01}|DietarySupplements_APIs\\DietarySupplements_APIs.csproj|c:\\users\\prohy\\onedrive\\desktop\\drsupliments_updated_6desc\\backend-doctor_suplinments\\backend-doctor_suplinments\\dietarysupplements_apis\\controllers\\wishlistcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE5DDD8B-D22A-457E-B73D-AC5EBA06BC01}|DietarySupplements_APIs\\DietarySupplements_APIs.csproj|solutionrelative:dietarysupplements_apis\\controllers\\wishlistcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE5DDD8B-D22A-457E-B73D-AC5EBA06BC01}|DietarySupplements_APIs\\DietarySupplements_APIs.csproj|c:\\users\\prohy\\onedrive\\desktop\\drsupliments_updated_6desc\\backend-doctor_suplinments\\backend-doctor_suplinments\\dietarysupplements_apis\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE5DDD8B-D22A-457E-B73D-AC5EBA06BC01}|DietarySupplements_APIs\\DietarySupplements_APIs.csproj|solutionrelative:dietarysupplements_apis\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE5DDD8B-D22A-457E-B73D-AC5EBA06BC01}|DietarySupplements_APIs\\DietarySupplements_APIs.csproj|c:\\users\\prohy\\onedrive\\desktop\\drsupliments_updated_6desc\\backend-doctor_suplinments\\backend-doctor_suplinments\\dietarysupplements_apis\\controllers\\reviewcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE5DDD8B-D22A-457E-B73D-AC5EBA06BC01}|DietarySupplements_APIs\\DietarySupplements_APIs.csproj|solutionrelative:dietarysupplements_apis\\controllers\\reviewcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE5DDD8B-D22A-457E-B73D-AC5EBA06BC01}|DietarySupplements_APIs\\DietarySupplements_APIs.csproj|c:\\users\\prohy\\onedrive\\desktop\\drsupliments_updated_6desc\\backend-doctor_suplinments\\backend-doctor_suplinments\\dietarysupplements_apis\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE5DDD8B-D22A-457E-B73D-AC5EBA06BC01}|DietarySupplements_APIs\\DietarySupplements_APIs.csproj|solutionrelative:dietarysupplements_apis\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE5DDD8B-D22A-457E-B73D-AC5EBA06BC01}|DietarySupplements_APIs\\DietarySupplements_APIs.csproj|c:\\users\\prohy\\onedrive\\desktop\\drsupliments_updated_6desc\\backend-doctor_suplinments\\backend-doctor_suplinments\\dietarysupplements_apis\\controllers\\orderdetailcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE5DDD8B-D22A-457E-B73D-AC5EBA06BC01}|DietarySupplements_APIs\\DietarySupplements_APIs.csproj|solutionrelative:dietarysupplements_apis\\controllers\\orderdetailcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE5DDD8B-D22A-457E-B73D-AC5EBA06BC01}|DietarySupplements_APIs\\DietarySupplements_APIs.csproj|c:\\users\\prohy\\onedrive\\desktop\\drsupliments_updated_6desc\\backend-doctor_suplinments\\backend-doctor_suplinments\\dietarysupplements_apis\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE5DDD8B-D22A-457E-B73D-AC5EBA06BC01}|DietarySupplements_APIs\\DietarySupplements_APIs.csproj|solutionrelative:dietarysupplements_apis\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{085E6057-FAB2-4325-BCC6-ABD7262CC60E}|DietarySupplements_BusinessLayer\\DietarySupplements_BusinessLayer.csproj|c:\\users\\prohy\\onedrive\\desktop\\drsupliments_updated_6desc\\backend-doctor_suplinments\\backend-doctor_suplinments\\dietarysupplements_businesslayer\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{085E6057-FAB2-4325-BCC6-ABD7262CC60E}|DietarySupplements_BusinessLayer\\DietarySupplements_BusinessLayer.csproj|solutionrelative:dietarysupplements_businesslayer\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{085E6057-FAB2-4325-BCC6-ABD7262CC60E}|DietarySupplements_BusinessLayer\\DietarySupplements_BusinessLayer.csproj|c:\\users\\prohy\\onedrive\\desktop\\drsupliments_updated_6desc\\backend-doctor_suplinments\\backend-doctor_suplinments\\dietarysupplements_businesslayer\\loginservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{085E6057-FAB2-4325-BCC6-ABD7262CC60E}|DietarySupplements_BusinessLayer\\DietarySupplements_BusinessLayer.csproj|solutionrelative:dietarysupplements_businesslayer\\loginservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{085E6057-FAB2-4325-BCC6-ABD7262CC60E}|DietarySupplements_BusinessLayer\\DietarySupplements_BusinessLayer.csproj|c:\\users\\prohy\\onedrive\\desktop\\drsupliments_updated_6desc\\backend-doctor_suplinments\\backend-doctor_suplinments\\dietarysupplements_businesslayer\\cartitemservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{085E6057-FAB2-4325-BCC6-ABD7262CC60E}|DietarySupplements_BusinessLayer\\DietarySupplements_BusinessLayer.csproj|solutionrelative:dietarysupplements_businesslayer\\cartitemservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB49E77D-AA45-4282-AD2D-250E8E0067AF}|DietarySupplements_DataAccessLayer\\DietarySupplements_DataAccessLayer.csproj|c:\\users\\prohy\\onedrive\\desktop\\drsupliments_updated_6desc\\backend-doctor_suplinments\\backend-doctor_suplinments\\dietarysupplements_dataaccesslayer\\dtos\\orderdetaildto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB49E77D-AA45-4282-AD2D-250E8E0067AF}|DietarySupplements_DataAccessLayer\\DietarySupplements_DataAccessLayer.csproj|solutionrelative:dietarysupplements_dataaccesslayer\\dtos\\orderdetaildto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB49E77D-AA45-4282-AD2D-250E8E0067AF}|DietarySupplements_DataAccessLayer\\DietarySupplements_DataAccessLayer.csproj|c:\\users\\prohy\\onedrive\\desktop\\drsupliments_updated_6desc\\backend-doctor_suplinments\\backend-doctor_suplinments\\dietarysupplements_dataaccesslayer\\categorydata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB49E77D-AA45-4282-AD2D-250E8E0067AF}|DietarySupplements_DataAccessLayer\\DietarySupplements_DataAccessLayer.csproj|solutionrelative:dietarysupplements_dataaccesslayer\\categorydata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB49E77D-AA45-4282-AD2D-250E8E0067AF}|DietarySupplements_DataAccessLayer\\DietarySupplements_DataAccessLayer.csproj|c:\\users\\prohy\\onedrive\\desktop\\drsupliments_updated_6desc\\backend-doctor_suplinments\\backend-doctor_suplinments\\dietarysupplements_dataaccesslayer\\productdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB49E77D-AA45-4282-AD2D-250E8E0067AF}|DietarySupplements_DataAccessLayer\\DietarySupplements_DataAccessLayer.csproj|solutionrelative:dietarysupplements_dataaccesslayer\\productdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB49E77D-AA45-4282-AD2D-250E8E0067AF}|DietarySupplements_DataAccessLayer\\DietarySupplements_DataAccessLayer.csproj|c:\\users\\prohy\\onedrive\\desktop\\drsupliments_updated_6desc\\backend-doctor_suplinments\\backend-doctor_suplinments\\dietarysupplements_dataaccesslayer\\coupondata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB49E77D-AA45-4282-AD2D-250E8E0067AF}|DietarySupplements_DataAccessLayer\\DietarySupplements_DataAccessLayer.csproj|solutionrelative:dietarysupplements_dataaccesslayer\\coupondata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB49E77D-AA45-4282-AD2D-250E8E0067AF}|DietarySupplements_DataAccessLayer\\DietarySupplements_DataAccessLayer.csproj|c:\\users\\prohy\\onedrive\\desktop\\drsupliments_updated_6desc\\backend-doctor_suplinments\\backend-doctor_suplinments\\dietarysupplements_dataaccesslayer\\dtos\\wishlistitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB49E77D-AA45-4282-AD2D-250E8E0067AF}|DietarySupplements_DataAccessLayer\\DietarySupplements_DataAccessLayer.csproj|solutionrelative:dietarysupplements_dataaccesslayer\\dtos\\wishlistitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB49E77D-AA45-4282-AD2D-250E8E0067AF}|DietarySupplements_DataAccessLayer\\DietarySupplements_DataAccessLayer.csproj|c:\\users\\prohy\\onedrive\\desktop\\drsupliments_updated_6desc\\backend-doctor_suplinments\\backend-doctor_suplinments\\dietarysupplements_dataaccesslayer\\dtos\\reviewdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB49E77D-AA45-4282-AD2D-250E8E0067AF}|DietarySupplements_DataAccessLayer\\DietarySupplements_DataAccessLayer.csproj|solutionrelative:dietarysupplements_dataaccesslayer\\dtos\\reviewdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB49E77D-AA45-4282-AD2D-250E8E0067AF}|DietarySupplements_DataAccessLayer\\DietarySupplements_DataAccessLayer.csproj|c:\\users\\prohy\\onedrive\\desktop\\drsupliments_updated_6desc\\backend-doctor_suplinments\\backend-doctor_suplinments\\dietarysupplements_dataaccesslayer\\dtos\\cartdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB49E77D-AA45-4282-AD2D-250E8E0067AF}|DietarySupplements_DataAccessLayer\\DietarySupplements_DataAccessLayer.csproj|solutionrelative:dietarysupplements_dataaccesslayer\\dtos\\cartdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE5DDD8B-D22A-457E-B73D-AC5EBA06BC01}|DietarySupplements_APIs\\DietarySupplements_APIs.csproj|c:\\users\\prohy\\onedrive\\desktop\\drsupliments_updated_6desc\\backend-doctor_suplinments\\backend-doctor_suplinments\\dietarysupplements_apis\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{BE5DDD8B-D22A-457E-B73D-AC5EBA06BC01}|DietarySupplements_APIs\\DietarySupplements_APIs.csproj|solutionrelative:dietarysupplements_apis\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE5DDD8B-D22A-457E-B73D-AC5EBA06BC01}|DietarySupplements_APIs\\DietarySupplements_APIs.csproj|c:\\users\\prohy\\onedrive\\desktop\\drsupliments_updated_6desc\\backend-doctor_suplinments\\backend-doctor_suplinments\\dietarysupplements_apis\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE5DDD8B-D22A-457E-B73D-AC5EBA06BC01}|DietarySupplements_APIs\\DietarySupplements_APIs.csproj|solutionrelative:dietarysupplements_apis\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE5DDD8B-D22A-457E-B73D-AC5EBA06BC01}|DietarySupplements_APIs\\DietarySupplements_APIs.csproj|c:\\users\\prohy\\onedrive\\desktop\\drsupliments_updated_6desc\\backend-doctor_suplinments\\backend-doctor_suplinments\\dietarysupplements_apis\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE5DDD8B-D22A-457E-B73D-AC5EBA06BC01}|DietarySupplements_APIs\\DietarySupplements_APIs.csproj|solutionrelative:dietarysupplements_apis\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE5DDD8B-D22A-457E-B73D-AC5EBA06BC01}|DietarySupplements_APIs\\DietarySupplements_APIs.csproj|c:\\users\\prohy\\onedrive\\desktop\\drsupliments_updated_6desc\\backend-doctor_suplinments\\backend-doctor_suplinments\\dietarysupplements_apis\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE5DDD8B-D22A-457E-B73D-AC5EBA06BC01}|DietarySupplements_APIs\\DietarySupplements_APIs.csproj|solutionrelative:dietarysupplements_apis\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE5DDD8B-D22A-457E-B73D-AC5EBA06BC01}|DietarySupplements_APIs\\DietarySupplements_APIs.csproj|c:\\users\\prohy\\onedrive\\desktop\\drsupliments_updated_6desc\\backend-doctor_suplinments\\backend-doctor_suplinments\\dietarysupplements_apis\\controllers\\couponcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE5DDD8B-D22A-457E-B73D-AC5EBA06BC01}|DietarySupplements_APIs\\DietarySupplements_APIs.csproj|solutionrelative:dietarysupplements_apis\\controllers\\couponcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE5DDD8B-D22A-457E-B73D-AC5EBA06BC01}|DietarySupplements_APIs\\DietarySupplements_APIs.csproj|c:\\users\\prohy\\onedrive\\desktop\\drsupliments_updated_6desc\\backend-doctor_suplinments\\backend-doctor_suplinments\\dietarysupplements_apis\\controllers\\brandcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE5DDD8B-D22A-457E-B73D-AC5EBA06BC01}|DietarySupplements_APIs\\DietarySupplements_APIs.csproj|solutionrelative:dietarysupplements_apis\\controllers\\brandcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LoginData.cs",
+              "DocumentMoniker": "C:\\Users\\prohy\\OneDrive\\Desktop\\DrSupliments_updated_6Desc\\BackEnd-Doctor_Suplinments\\BackEnd-Doctor_Suplinments\\DietarySupplements_DataAccessLayer\\LoginData.cs",
+              "RelativeDocumentMoniker": "DietarySupplements_DataAccessLayer\\LoginData.cs",
+              "ToolTip": "C:\\Users\\prohy\\OneDrive\\Desktop\\DrSupliments_updated_6Desc\\BackEnd-Doctor_Suplinments\\BackEnd-Doctor_Suplinments\\DietarySupplements_DataAccessLayer\\LoginData.cs",
+              "RelativeToolTip": "DietarySupplements_DataAccessLayer\\LoginData.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-26T08:10:01.81Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "OrderDetail.cs",
+              "DocumentMoniker": "C:\\Users\\prohy\\OneDrive\\Desktop\\DrSupliments_updated_6Desc\\BackEnd-Doctor_Suplinments\\BackEnd-Doctor_Suplinments\\DietarySupplements_BusinessLayer\\OrderDetail.cs",
+              "RelativeDocumentMoniker": "DietarySupplements_BusinessLayer\\OrderDetail.cs",
+              "ToolTip": "C:\\Users\\prohy\\OneDrive\\Desktop\\DrSupliments_updated_6Desc\\BackEnd-Doctor_Suplinments\\BackEnd-Doctor_Suplinments\\DietarySupplements_BusinessLayer\\OrderDetail.cs",
+              "RelativeToolTip": "DietarySupplements_BusinessLayer\\OrderDetail.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-26T08:09:56.416Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CouponService.cs",
+              "DocumentMoniker": "C:\\Users\\prohy\\OneDrive\\Desktop\\DrSupliments_updated_6Desc\\BackEnd-Doctor_Suplinments\\BackEnd-Doctor_Suplinments\\DietarySupplements_BusinessLayer\\CouponService.cs",
+              "RelativeDocumentMoniker": "DietarySupplements_BusinessLayer\\CouponService.cs",
+              "ToolTip": "C:\\Users\\prohy\\OneDrive\\Desktop\\DrSupliments_updated_6Desc\\BackEnd-Doctor_Suplinments\\BackEnd-Doctor_Suplinments\\DietarySupplements_BusinessLayer\\CouponService.cs",
+              "RelativeToolTip": "DietarySupplements_BusinessLayer\\CouponService.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-26T08:09:51.672Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CategoryService.cs",
+              "DocumentMoniker": "C:\\Users\\prohy\\OneDrive\\Desktop\\DrSupliments_updated_6Desc\\BackEnd-Doctor_Suplinments\\BackEnd-Doctor_Suplinments\\DietarySupplements_BusinessLayer\\CategoryService.cs",
+              "RelativeDocumentMoniker": "DietarySupplements_BusinessLayer\\CategoryService.cs",
+              "ToolTip": "C:\\Users\\prohy\\OneDrive\\Desktop\\DrSupliments_updated_6Desc\\BackEnd-Doctor_Suplinments\\BackEnd-Doctor_Suplinments\\DietarySupplements_BusinessLayer\\CategoryService.cs",
+              "RelativeToolTip": "DietarySupplements_BusinessLayer\\CategoryService.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-26T08:09:46.95Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ReviewController.cs",
+              "DocumentMoniker": "C:\\Users\\prohy\\OneDrive\\Desktop\\DrSupliments_updated_6Desc\\BackEnd-Doctor_Suplinments\\BackEnd-Doctor_Suplinments\\DietarySupplements_APIs\\Controllers\\ReviewController.cs",
+              "RelativeDocumentMoniker": "DietarySupplements_APIs\\Controllers\\ReviewController.cs",
+              "ToolTip": "C:\\Users\\prohy\\OneDrive\\Desktop\\DrSupliments_updated_6Desc\\BackEnd-Doctor_Suplinments\\BackEnd-Doctor_Suplinments\\DietarySupplements_APIs\\Controllers\\ReviewController.cs",
+              "RelativeToolTip": "DietarySupplements_APIs\\Controllers\\ReviewController.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-26T08:09:21.726Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ProductService.cs",
+              "DocumentMoniker": "C:\\Users\\prohy\\OneDrive\\Desktop\\DrSupliments_updated_6Desc\\BackEnd-Doctor_Suplinments\\BackEnd-Doctor_Suplinments\\DietarySupplements_BusinessLayer\\ProductService.cs",
+              "RelativeDocumentMoniker": "DietarySupplements_BusinessLayer\\ProductService.cs",
+              "ToolTip": "C:\\Users\\prohy\\OneDrive\\Desktop\\DrSupliments_updated_6Desc\\BackEnd-Doctor_Suplinments\\BackEnd-Doctor_Suplinments\\DietarySupplements_BusinessLayer\\ProductService.cs",
+              "RelativeToolTip": "DietarySupplements_BusinessLayer\\ProductService.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-26T08:09:12.844Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "OrderDetailController.cs",
+              "DocumentMoniker": "C:\\Users\\prohy\\OneDrive\\Desktop\\DrSupliments_updated_6Desc\\BackEnd-Doctor_Suplinments\\BackEnd-Doctor_Suplinments\\DietarySupplements_APIs\\Controllers\\OrderDetailController.cs",
+              "RelativeDocumentMoniker": "DietarySupplements_APIs\\Controllers\\OrderDetailController.cs",
+              "ToolTip": "C:\\Users\\prohy\\OneDrive\\Desktop\\DrSupliments_updated_6Desc\\BackEnd-Doctor_Suplinments\\BackEnd-Doctor_Suplinments\\DietarySupplements_APIs\\Controllers\\OrderDetailController.cs",
+              "RelativeToolTip": "DietarySupplements_APIs\\Controllers\\OrderDetailController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABwAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T12:03:24.951Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "LoginController.cs",
+              "DocumentMoniker": "C:\\Users\\prohy\\OneDrive\\Desktop\\DrSupliments_updated_6Desc\\BackEnd-Doctor_Suplinments\\BackEnd-Doctor_Suplinments\\DietarySupplements_APIs\\Controllers\\LoginController.cs",
+              "RelativeDocumentMoniker": "DietarySupplements_APIs\\Controllers\\LoginController.cs",
+              "ToolTip": "C:\\Users\\prohy\\OneDrive\\Desktop\\DrSupliments_updated_6Desc\\BackEnd-Doctor_Suplinments\\BackEnd-Doctor_Suplinments\\DietarySupplements_APIs\\Controllers\\LoginController.cs",
+              "RelativeToolTip": "DietarySupplements_APIs\\Controllers\\LoginController.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAQwCYAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T12:03:24.955Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "C:\\Users\\prohy\\OneDrive\\Desktop\\DrSupliments_updated_6Desc\\BackEnd-Doctor_Suplinments\\BackEnd-Doctor_Suplinments\\DietarySupplements_APIs\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "DietarySupplements_APIs\\Controllers\\UserController.cs",
+              "ToolTip": "C:\\Users\\prohy\\OneDrive\\Desktop\\DrSupliments_updated_6Desc\\BackEnd-Doctor_Suplinments\\BackEnd-Doctor_Suplinments\\DietarySupplements_APIs\\Controllers\\UserController.cs",
+              "RelativeToolTip": "DietarySupplements_APIs\\Controllers\\UserController.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAkwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T12:03:24.855Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "WishListController.cs",
+              "DocumentMoniker": "C:\\Users\\prohy\\OneDrive\\Desktop\\DrSupliments_updated_6Desc\\BackEnd-Doctor_Suplinments\\BackEnd-Doctor_Suplinments\\DietarySupplements_APIs\\Controllers\\WishListController.cs",
+              "RelativeDocumentMoniker": "DietarySupplements_APIs\\Controllers\\WishListController.cs",
+              "ToolTip": "C:\\Users\\prohy\\OneDrive\\Desktop\\DrSupliments_updated_6Desc\\BackEnd-Doctor_Suplinments\\BackEnd-Doctor_Suplinments\\DietarySupplements_APIs\\Controllers\\WishListController.cs",
+              "RelativeToolTip": "DietarySupplements_APIs\\Controllers\\WishListController.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAuwEkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T12:03:24.945Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "LoginService.cs",
+              "DocumentMoniker": "C:\\Users\\prohy\\OneDrive\\Desktop\\DrSupliments_updated_6Desc\\BackEnd-Doctor_Suplinments\\BackEnd-Doctor_Suplinments\\DietarySupplements_BusinessLayer\\LoginService.cs",
+              "RelativeDocumentMoniker": "DietarySupplements_BusinessLayer\\LoginService.cs",
+              "ToolTip": "C:\\Users\\prohy\\OneDrive\\Desktop\\DrSupliments_updated_6Desc\\BackEnd-Doctor_Suplinments\\BackEnd-Doctor_Suplinments\\DietarySupplements_BusinessLayer\\LoginService.cs",
+              "RelativeToolTip": "DietarySupplements_BusinessLayer\\LoginService.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAA1wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-26T08:09:08.008Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CartItemService.cs",
+              "DocumentMoniker": "C:\\Users\\prohy\\OneDrive\\Desktop\\DrSupliments_updated_6Desc\\BackEnd-Doctor_Suplinments\\BackEnd-Doctor_Suplinments\\DietarySupplements_BusinessLayer\\CartItemService.cs",
+              "RelativeDocumentMoniker": "DietarySupplements_BusinessLayer\\CartItemService.cs",
+              "ToolTip": "C:\\Users\\prohy\\OneDrive\\Desktop\\DrSupliments_updated_6Desc\\BackEnd-Doctor_Suplinments\\BackEnd-Doctor_Suplinments\\DietarySupplements_BusinessLayer\\CartItemService.cs",
+              "RelativeToolTip": "DietarySupplements_BusinessLayer\\CartItemService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-26T08:09:06.662Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CategoryData.cs",
+              "DocumentMoniker": "C:\\Users\\prohy\\OneDrive\\Desktop\\DrSupliments_updated_6Desc\\BackEnd-Doctor_Suplinments\\BackEnd-Doctor_Suplinments\\DietarySupplements_DataAccessLayer\\CategoryData.cs",
+              "RelativeDocumentMoniker": "DietarySupplements_DataAccessLayer\\CategoryData.cs",
+              "ToolTip": "C:\\Users\\prohy\\OneDrive\\Desktop\\DrSupliments_updated_6Desc\\BackEnd-Doctor_Suplinments\\BackEnd-Doctor_Suplinments\\DietarySupplements_DataAccessLayer\\CategoryData.cs",
+              "RelativeToolTip": "DietarySupplements_DataAccessLayer\\CategoryData.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-26T08:08:34.08Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ProductData.cs",
+              "DocumentMoniker": "C:\\Users\\prohy\\OneDrive\\Desktop\\DrSupliments_updated_6Desc\\BackEnd-Doctor_Suplinments\\BackEnd-Doctor_Suplinments\\DietarySupplements_DataAccessLayer\\ProductData.cs",
+              "RelativeDocumentMoniker": "DietarySupplements_DataAccessLayer\\ProductData.cs",
+              "ToolTip": "C:\\Users\\prohy\\OneDrive\\Desktop\\DrSupliments_updated_6Desc\\BackEnd-Doctor_Suplinments\\BackEnd-Doctor_Suplinments\\DietarySupplements_DataAccessLayer\\ProductData.cs",
+              "RelativeToolTip": "DietarySupplements_DataAccessLayer\\ProductData.cs",
+              "ViewState": "AgIAAJ8AAAAAAAAAAAAuwKUAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-26T08:08:24.879Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "CouponData.cs",
+              "DocumentMoniker": "C:\\Users\\prohy\\OneDrive\\Desktop\\DrSupliments_updated_6Desc\\BackEnd-Doctor_Suplinments\\BackEnd-Doctor_Suplinments\\DietarySupplements_DataAccessLayer\\CouponData.cs",
+              "RelativeDocumentMoniker": "DietarySupplements_DataAccessLayer\\CouponData.cs",
+              "ToolTip": "C:\\Users\\prohy\\OneDrive\\Desktop\\DrSupliments_updated_6Desc\\BackEnd-Doctor_Suplinments\\BackEnd-Doctor_Suplinments\\DietarySupplements_DataAccessLayer\\CouponData.cs",
+              "RelativeToolTip": "DietarySupplements_DataAccessLayer\\CouponData.cs",
+              "ViewState": "AgIAAF8AAAAAAAAAAAAAAEgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-26T08:08:10.136Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CategoryController.cs",
+              "DocumentMoniker": "C:\\Users\\prohy\\OneDrive\\Desktop\\DrSupliments_updated_6Desc\\BackEnd-Doctor_Suplinments\\BackEnd-Doctor_Suplinments\\DietarySupplements_APIs\\Controllers\\CategoryController.cs",
+              "RelativeDocumentMoniker": "DietarySupplements_APIs\\Controllers\\CategoryController.cs",
+              "ToolTip": "C:\\Users\\prohy\\OneDrive\\Desktop\\DrSupliments_updated_6Desc\\BackEnd-Doctor_Suplinments\\BackEnd-Doctor_Suplinments\\DietarySupplements_APIs\\Controllers\\CategoryController.cs",
+              "RelativeToolTip": "DietarySupplements_APIs\\Controllers\\CategoryController.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwB0AAABvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T12:03:24.959Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "WishListItemDTO.cs",
+              "DocumentMoniker": "C:\\Users\\prohy\\OneDrive\\Desktop\\DrSupliments_updated_6Desc\\BackEnd-Doctor_Suplinments\\BackEnd-Doctor_Suplinments\\DietarySupplements_DataAccessLayer\\DTOs\\WishListItemDTO.cs",
+              "RelativeDocumentMoniker": "DietarySupplements_DataAccessLayer\\DTOs\\WishListItemDTO.cs",
+              "ToolTip": "C:\\Users\\prohy\\OneDrive\\Desktop\\DrSupliments_updated_6Desc\\BackEnd-Doctor_Suplinments\\BackEnd-Doctor_Suplinments\\DietarySupplements_DataAccessLayer\\DTOs\\WishListItemDTO.cs",
+              "RelativeToolTip": "DietarySupplements_DataAccessLayer\\DTOs\\WishListItemDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-26T08:08:08.073Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ReviewDTO.cs",
+              "DocumentMoniker": "C:\\Users\\prohy\\OneDrive\\Desktop\\DrSupliments_updated_6Desc\\BackEnd-Doctor_Suplinments\\BackEnd-Doctor_Suplinments\\DietarySupplements_DataAccessLayer\\DTOs\\ReviewDTO.cs",
+              "RelativeDocumentMoniker": "DietarySupplements_DataAccessLayer\\DTOs\\ReviewDTO.cs",
+              "ToolTip": "C:\\Users\\prohy\\OneDrive\\Desktop\\DrSupliments_updated_6Desc\\BackEnd-Doctor_Suplinments\\BackEnd-Doctor_Suplinments\\DietarySupplements_DataAccessLayer\\DTOs\\ReviewDTO.cs",
+              "RelativeToolTip": "DietarySupplements_DataAccessLayer\\DTOs\\ReviewDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-26T08:08:06.884Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "OrderDetailDTO.cs",
+              "DocumentMoniker": "C:\\Users\\prohy\\OneDrive\\Desktop\\DrSupliments_updated_6Desc\\BackEnd-Doctor_Suplinments\\BackEnd-Doctor_Suplinments\\DietarySupplements_DataAccessLayer\\DTOs\\OrderDetailDTO.cs",
+              "RelativeDocumentMoniker": "DietarySupplements_DataAccessLayer\\DTOs\\OrderDetailDTO.cs",
+              "ToolTip": "C:\\Users\\prohy\\OneDrive\\Desktop\\DrSupliments_updated_6Desc\\BackEnd-Doctor_Suplinments\\BackEnd-Doctor_Suplinments\\DietarySupplements_DataAccessLayer\\DTOs\\OrderDetailDTO.cs",
+              "RelativeToolTip": "DietarySupplements_DataAccessLayer\\DTOs\\OrderDetailDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-26T08:08:04.923Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "CartDTO.cs",
+              "DocumentMoniker": "C:\\Users\\prohy\\OneDrive\\Desktop\\DrSupliments_updated_6Desc\\BackEnd-Doctor_Suplinments\\BackEnd-Doctor_Suplinments\\DietarySupplements_DataAccessLayer\\DTOs\\CartDTO.cs",
+              "RelativeDocumentMoniker": "DietarySupplements_DataAccessLayer\\DTOs\\CartDTO.cs",
+              "ToolTip": "C:\\Users\\prohy\\OneDrive\\Desktop\\DrSupliments_updated_6Desc\\BackEnd-Doctor_Suplinments\\BackEnd-Doctor_Suplinments\\DietarySupplements_DataAccessLayer\\DTOs\\CartDTO.cs",
+              "RelativeToolTip": "DietarySupplements_DataAccessLayer\\DTOs\\CartDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-26T08:08:03.666Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\prohy\\OneDrive\\Desktop\\DrSupliments_updated_6Desc\\BackEnd-Doctor_Suplinments\\BackEnd-Doctor_Suplinments\\DietarySupplements_APIs\\appsettings.json",
+              "RelativeDocumentMoniker": "DietarySupplements_APIs\\appsettings.json",
+              "ToolTip": "C:\\Users\\prohy\\OneDrive\\Desktop\\DrSupliments_updated_6Desc\\BackEnd-Doctor_Suplinments\\BackEnd-Doctor_Suplinments\\DietarySupplements_APIs\\appsettings.json",
+              "RelativeToolTip": "DietarySupplements_APIs\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-20T15:43:47.329Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "CartController.cs",
+              "DocumentMoniker": "C:\\Users\\prohy\\OneDrive\\Desktop\\DrSupliments_updated_6Desc\\BackEnd-Doctor_Suplinments\\BackEnd-Doctor_Suplinments\\DietarySupplements_APIs\\Controllers\\CartController.cs",
+              "RelativeDocumentMoniker": "DietarySupplements_APIs\\Controllers\\CartController.cs",
+              "ToolTip": "C:\\Users\\prohy\\OneDrive\\Desktop\\DrSupliments_updated_6Desc\\BackEnd-Doctor_Suplinments\\BackEnd-Doctor_Suplinments\\DietarySupplements_APIs\\Controllers\\CartController.cs",
+              "RelativeToolTip": "DietarySupplements_APIs\\Controllers\\CartController.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwB8AAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T12:03:24.947Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\Users\\prohy\\OneDrive\\Desktop\\DrSupliments_updated_6Desc\\BackEnd-Doctor_Suplinments\\BackEnd-Doctor_Suplinments\\DietarySupplements_APIs\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "DietarySupplements_APIs\\Controllers\\ProductController.cs",
+              "ToolTip": "C:\\Users\\prohy\\OneDrive\\Desktop\\DrSupliments_updated_6Desc\\BackEnd-Doctor_Suplinments\\BackEnd-Doctor_Suplinments\\DietarySupplements_APIs\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "DietarySupplements_APIs\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGAAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T12:03:24.949Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "OrderController.cs",
+              "DocumentMoniker": "C:\\Users\\prohy\\OneDrive\\Desktop\\DrSupliments_updated_6Desc\\BackEnd-Doctor_Suplinments\\BackEnd-Doctor_Suplinments\\DietarySupplements_APIs\\Controllers\\OrderController.cs",
+              "RelativeDocumentMoniker": "DietarySupplements_APIs\\Controllers\\OrderController.cs",
+              "ToolTip": "C:\\Users\\prohy\\OneDrive\\Desktop\\DrSupliments_updated_6Desc\\BackEnd-Doctor_Suplinments\\BackEnd-Doctor_Suplinments\\DietarySupplements_APIs\\Controllers\\OrderController.cs",
+              "RelativeToolTip": "DietarySupplements_APIs\\Controllers\\OrderController.cs",
+              "ViewState": "AgIAAFAAAAAAAAAAAAAswFwAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T12:03:24.954Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "CouponController.cs",
+              "DocumentMoniker": "C:\\Users\\prohy\\OneDrive\\Desktop\\DrSupliments_updated_6Desc\\BackEnd-Doctor_Suplinments\\BackEnd-Doctor_Suplinments\\DietarySupplements_APIs\\Controllers\\CouponController.cs",
+              "RelativeDocumentMoniker": "DietarySupplements_APIs\\Controllers\\CouponController.cs",
+              "ToolTip": "C:\\Users\\prohy\\OneDrive\\Desktop\\DrSupliments_updated_6Desc\\BackEnd-Doctor_Suplinments\\BackEnd-Doctor_Suplinments\\DietarySupplements_APIs\\Controllers\\CouponController.cs",
+              "RelativeToolTip": "DietarySupplements_APIs\\Controllers\\CouponController.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAkwDgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T12:03:24.957Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "BrandController.cs",
+              "DocumentMoniker": "C:\\Users\\prohy\\OneDrive\\Desktop\\DrSupliments_updated_6Desc\\BackEnd-Doctor_Suplinments\\BackEnd-Doctor_Suplinments\\DietarySupplements_APIs\\Controllers\\BrandController.cs",
+              "RelativeDocumentMoniker": "DietarySupplements_APIs\\Controllers\\BrandController.cs",
+              "ToolTip": "C:\\Users\\prohy\\OneDrive\\Desktop\\DrSupliments_updated_6Desc\\BackEnd-Doctor_Suplinments\\BackEnd-Doctor_Suplinments\\DietarySupplements_APIs\\Controllers\\BrandController.cs",
+              "RelativeToolTip": "DietarySupplements_APIs\\Controllers\\BrandController.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAADEAAABRAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T12:03:24.961Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+C:\Users\prohy\OneDrive\Desktop\DietarySupplements_ECommerceProject\DietarySupplements_BusinessLayer\bin\Debug\net8.0\DietarySupplements_BusinessLayer.deps.json
+C:\Users\prohy\OneDrive\Desktop\DietarySupplements_ECommerceProject\DietarySupplements_BusinessLayer\bin\Debug\net8.0\DietarySupplements_BusinessLayer.dll
+C:\Users\prohy\OneDrive\Desktop\DietarySupplements_ECommerceProject\DietarySupplements_BusinessLayer\bin\Debug\net8.0\DietarySupplements_BusinessLayer.pdb
+C:\Users\prohy\OneDrive\Desktop\DietarySupplements_ECommerceProject\DietarySupplements_BusinessLayer\bin\Debug\net8.0\DietarySupplements_DataAccessLayer.dll
+C:\Users\prohy\OneDrive\Desktop\DietarySupplements_ECommerceProject\DietarySupplements_BusinessLayer\bin\Debug\net8.0\DietarySupplements_DataAccessLayer.pdb
+C:\Users\prohy\OneDrive\Desktop\DietarySupplements_ECommerceProject\DietarySupplements_BusinessLayer\obj\Debug\net8.0\DietarySupplements_BusinessLayer.csproj.AssemblyReference.cache
+C:\Users\prohy\OneDrive\Desktop\DietarySupplements_ECommerceProject\DietarySupplements_BusinessLayer\obj\Debug\net8.0\DietarySupplements_BusinessLayer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\prohy\OneDrive\Desktop\DietarySupplements_ECommerceProject\DietarySupplements_BusinessLayer\obj\Debug\net8.0\DietarySupplements_BusinessLayer.AssemblyInfoInputs.cache
+C:\Users\prohy\OneDrive\Desktop\DietarySupplements_ECommerceProject\DietarySupplements_BusinessLayer\obj\Debug\net8.0\DietarySupplements_BusinessLayer.AssemblyInfo.cs
+C:\Users\prohy\OneDrive\Desktop\DietarySupplements_ECommerceProject\DietarySupplements_BusinessLayer\obj\Debug\net8.0\DietarySupplements_BusinessLayer.csproj.CoreCompileInputs.cache
+C:\Users\prohy\OneDrive\Desktop\DietarySupplements_ECommerceProject\DietarySupplements_BusinessLayer\obj\Debug\net8.0\DietaryS.195DC794.Up2Date
+C:\Users\prohy\OneDrive\Desktop\DietarySupplements_ECommerceProject\DietarySupplements_BusinessLayer\obj\Debug\net8.0\DietarySupplements_BusinessLayer.dll
+C:\Users\prohy\OneDrive\Desktop\DietarySupplements_ECommerceProject\DietarySupplements_BusinessLayer\obj\Debug\net8.0\refint\DietarySupplements_BusinessLayer.dll
+C:\Users\prohy\OneDrive\Desktop\DietarySupplements_ECommerceProject\DietarySupplements_BusinessLayer\obj\Debug\net8.0\DietarySupplements_BusinessLayer.pdb
+C:\Users\prohy\OneDrive\Desktop\DietarySupplements_ECommerceProject\DietarySupplements_BusinessLayer\obj\Debug\net8.0\ref\DietarySupplements_BusinessLayer.dll
+C:\Users\prohy\OneDrive\Desktop\BE-DietarySupplements_ECommerceProject\DietarySupplements_BusinessLayer\bin\Debug\net8.0\DietarySupplements_BusinessLayer.deps.json
+C:\Users\prohy\OneDrive\Desktop\BE-DietarySupplements_ECommerceProject\DietarySupplements_BusinessLayer\bin\Debug\net8.0\DietarySupplements_BusinessLayer.dll
+C:\Users\prohy\OneDrive\Desktop\BE-DietarySupplements_ECommerceProject\DietarySupplements_BusinessLayer\bin\Debug\net8.0\DietarySupplements_BusinessLayer.pdb
+C:\Users\prohy\OneDrive\Desktop\BE-DietarySupplements_ECommerceProject\DietarySupplements_BusinessLayer\bin\Debug\net8.0\DietarySupplements_DataAccessLayer.dll
+C:\Users\prohy\OneDrive\Desktop\BE-DietarySupplements_ECommerceProject\DietarySupplements_BusinessLayer\bin\Debug\net8.0\DietarySupplements_DataAccessLayer.pdb
+C:\Users\prohy\OneDrive\Desktop\BE-DietarySupplements_ECommerceProject\DietarySupplements_BusinessLayer\obj\Debug\net8.0\DietarySupplements_BusinessLayer.csproj.AssemblyReference.cache
+C:\Users\prohy\OneDrive\Desktop\BE-DietarySupplements_ECommerceProject\DietarySupplements_BusinessLayer\obj\Debug\net8.0\DietarySupplements_BusinessLayer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\prohy\OneDrive\Desktop\BE-DietarySupplements_ECommerceProject\DietarySupplements_BusinessLayer\obj\Debug\net8.0\DietarySupplements_BusinessLayer.AssemblyInfoInputs.cache
+C:\Users\prohy\OneDrive\Desktop\BE-DietarySupplements_ECommerceProject\DietarySupplements_BusinessLayer\obj\Debug\net8.0\DietarySupplements_BusinessLayer.AssemblyInfo.cs
+C:\Users\prohy\OneDrive\Desktop\BE-DietarySupplements_ECommerceProject\DietarySupplements_BusinessLayer\obj\Debug\net8.0\DietarySupplements_BusinessLayer.csproj.CoreCompileInputs.cache
+C:\Users\prohy\OneDrive\Desktop\BE-DietarySupplements_ECommerceProject\DietarySupplements_BusinessLayer\obj\Debug\net8.0\DietaryS.195DC794.Up2Date
+C:\Users\prohy\OneDrive\Desktop\BE-DietarySupplements_ECommerceProject\DietarySupplements_BusinessLayer\obj\Debug\net8.0\DietarySupplements_BusinessLayer.dll
+C:\Users\prohy\OneDrive\Desktop\BE-DietarySupplements_ECommerceProject\DietarySupplements_BusinessLayer\obj\Debug\net8.0\refint\DietarySupplements_BusinessLayer.dll
+C:\Users\prohy\OneDrive\Desktop\BE-DietarySupplements_ECommerceProject\DietarySupplements_BusinessLayer\obj\Debug\net8.0\DietarySupplements_BusinessLayer.pdb
+C:\Users\prohy\OneDrive\Desktop\BE-DietarySupplements_ECommerceProject\DietarySupplements_BusinessLayer\obj\Debug\net8.0\ref\DietarySupplements_BusinessLayer.dll
+C:\Users\prohy\OneDrive\Desktop\DS\DietarySupplements_BusinessLayer\bin\Debug\net8.0\DietarySupplements_BusinessLayer.deps.json
+C:\Users\prohy\OneDrive\Desktop\DS\DietarySupplements_BusinessLayer\bin\Debug\net8.0\DietarySupplements_BusinessLayer.dll
+C:\Users\prohy\OneDrive\Desktop\DS\DietarySupplements_BusinessLayer\bin\Debug\net8.0\DietarySupplements_BusinessLayer.pdb
+C:\Users\prohy\OneDrive\Desktop\DS\DietarySupplements_BusinessLayer\bin\Debug\net8.0\DietarySupplements_DataAccessLayer.dll
+C:\Users\prohy\OneDrive\Desktop\DS\DietarySupplements_BusinessLayer\bin\Debug\net8.0\DietarySupplements_DataAccessLayer.pdb
+C:\Users\prohy\OneDrive\Desktop\DS\DietarySupplements_BusinessLayer\obj\Debug\net8.0\DietarySupplements_BusinessLayer.csproj.AssemblyReference.cache
+C:\Users\prohy\OneDrive\Desktop\DS\DietarySupplements_BusinessLayer\obj\Debug\net8.0\DietarySupplements_BusinessLayer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\prohy\OneDrive\Desktop\DS\DietarySupplements_BusinessLayer\obj\Debug\net8.0\DietarySupplements_BusinessLayer.AssemblyInfoInputs.cache
+C:\Users\prohy\OneDrive\Desktop\DS\DietarySupplements_BusinessLayer\obj\Debug\net8.0\DietarySupplements_BusinessLayer.AssemblyInfo.cs
+C:\Users\prohy\OneDrive\Desktop\DS\DietarySupplements_BusinessLayer\obj\Debug\net8.0\DietarySupplements_BusinessLayer.csproj.CoreCompileInputs.cache
+C:\Users\prohy\OneDrive\Desktop\DS\DietarySupplements_BusinessLayer\obj\Debug\net8.0\DietaryS.195DC794.Up2Date
+C:\Users\prohy\OneDrive\Desktop\DS\DietarySupplements_BusinessLayer\obj\Debug\net8.0\DietarySupplements_BusinessLayer.dll
+C:\Users\prohy\OneDrive\Desktop\DS\DietarySupplements_BusinessLayer\obj\Debug\net8.0\refint\DietarySupplements_BusinessLayer.dll
+C:\Users\prohy\OneDrive\Desktop\DS\DietarySupplements_BusinessLayer\obj\Debug\net8.0\DietarySupplements_BusinessLayer.pdb
+C:\Users\prohy\OneDrive\Desktop\DS\DietarySupplements_BusinessLayer\obj\Debug\net8.0\ref\DietarySupplements_BusinessLayer.dll
+C:\Users\prohy\OneDrive\Desktop\jkj\BE-DietarySupplements_ECommerceProject - Copy\DietarySupplements_BusinessLayer\bin\Debug\net8.0\DietarySupplements_BusinessLayer.deps.json
+C:\Users\prohy\OneDrive\Desktop\jkj\BE-DietarySupplements_ECommerceProject - Copy\DietarySupplements_BusinessLayer\bin\Debug\net8.0\DietarySupplements_BusinessLayer.dll
+C:\Users\prohy\OneDrive\Desktop\jkj\BE-DietarySupplements_ECommerceProject - Copy\DietarySupplements_BusinessLayer\bin\Debug\net8.0\DietarySupplements_BusinessLayer.pdb
+C:\Users\prohy\OneDrive\Desktop\jkj\BE-DietarySupplements_ECommerceProject - Copy\DietarySupplements_BusinessLayer\bin\Debug\net8.0\DietarySupplements_DataAccessLayer.dll
+C:\Users\prohy\OneDrive\Desktop\jkj\BE-DietarySupplements_ECommerceProject - Copy\DietarySupplements_BusinessLayer\bin\Debug\net8.0\DietarySupplements_DataAccessLayer.pdb
+C:\Users\prohy\OneDrive\Desktop\jkj\BE-DietarySupplements_ECommerceProject - Copy\DietarySupplements_BusinessLayer\obj\Debug\net8.0\DietarySupplements_BusinessLayer.csproj.AssemblyReference.cache
+C:\Users\prohy\OneDrive\Desktop\jkj\BE-DietarySupplements_ECommerceProject - Copy\DietarySupplements_BusinessLayer\obj\Debug\net8.0\DietarySupplements_BusinessLayer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\prohy\OneDrive\Desktop\jkj\BE-DietarySupplements_ECommerceProject - Copy\DietarySupplements_BusinessLayer\obj\Debug\net8.0\DietarySupplements_BusinessLayer.AssemblyInfoInputs.cache
+C:\Users\prohy\OneDrive\Desktop\jkj\BE-DietarySupplements_ECommerceProject - Copy\DietarySupplements_BusinessLayer\obj\Debug\net8.0\DietarySupplements_BusinessLayer.AssemblyInfo.cs
+C:\Users\prohy\OneDrive\Desktop\jkj\BE-DietarySupplements_ECommerceProject - Copy\DietarySupplements_BusinessLayer\obj\Debug\net8.0\DietarySupplements_BusinessLayer.csproj.CoreCompileInputs.cache
+C:\Users\prohy\OneDrive\Desktop\jkj\BE-DietarySupplements_ECommerceProject - Copy\DietarySupplements_BusinessLayer\obj\Debug\net8.0\DietaryS.195DC794.Up2Date
+C:\Users\prohy\OneDrive\Desktop\jkj\BE-DietarySupplements_ECommerceProject - Copy\DietarySupplements_BusinessLayer\obj\Debug\net8.0\DietarySupplements_BusinessLayer.dll
+C:\Users\prohy\OneDrive\Desktop\jkj\BE-DietarySupplements_ECommerceProject - Copy\DietarySupplements_BusinessLayer\obj\Debug\net8.0\refint\DietarySupplements_BusinessLayer.dll
+C:\Users\prohy\OneDrive\Desktop\jkj\BE-DietarySupplements_ECommerceProject - Copy\DietarySupplements_BusinessLayer\obj\Debug\net8.0\DietarySupplements_BusinessLayer.pdb
+C:\Users\prohy\OneDrive\Desktop\jkj\BE-DietarySupplements_ECommerceProject - Copy\DietarySupplements_BusinessLayer\obj\Debug\net8.0\ref\DietarySupplements_BusinessLayer.dll
+C:\Users\prohy\OneDrive\Desktop\jkj\BackEnd-Doctor_Suplinments\DietarySupplements_BusinessLayer\bin\Debug\net8.0\DietarySupplements_BusinessLayer.deps.json
+C:\Users\prohy\OneDrive\Desktop\jkj\BackEnd-Doctor_Suplinments\DietarySupplements_BusinessLayer\bin\Debug\net8.0\DietarySupplements_BusinessLayer.dll
+C:\Users\prohy\OneDrive\Desktop\jkj\BackEnd-Doctor_Suplinments\DietarySupplements_BusinessLayer\bin\Debug\net8.0\DietarySupplements_BusinessLayer.pdb
+C:\Users\prohy\OneDrive\Desktop\jkj\BackEnd-Doctor_Suplinments\DietarySupplements_BusinessLayer\bin\Debug\net8.0\DietarySupplements_DataAccessLayer.dll
+C:\Users\prohy\OneDrive\Desktop\jkj\BackEnd-Doctor_Suplinments\DietarySupplements_BusinessLayer\bin\Debug\net8.0\DietarySupplements_DataAccessLayer.pdb
+C:\Users\prohy\OneDrive\Desktop\jkj\BackEnd-Doctor_Suplinments\DietarySupplements_BusinessLayer\obj\Debug\net8.0\DietarySupplements_BusinessLayer.csproj.AssemblyReference.cache
+C:\Users\prohy\OneDrive\Desktop\jkj\BackEnd-Doctor_Suplinments\DietarySupplements_BusinessLayer\obj\Debug\net8.0\DietarySupplements_BusinessLayer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\prohy\OneDrive\Desktop\jkj\BackEnd-Doctor_Suplinments\DietarySupplements_BusinessLayer\obj\Debug\net8.0\DietarySupplements_BusinessLayer.AssemblyInfoInputs.cache
+C:\Users\prohy\OneDrive\Desktop\jkj\BackEnd-Doctor_Suplinments\DietarySupplements_BusinessLayer\obj\Debug\net8.0\DietarySupplements_BusinessLayer.AssemblyInfo.cs
+C:\Users\prohy\OneDrive\Desktop\jkj\BackEnd-Doctor_Suplinments\DietarySupplements_BusinessLayer\obj\Debug\net8.0\DietarySupplements_BusinessLayer.csproj.CoreCompileInputs.cache
+C:\Users\prohy\OneDrive\Desktop\jkj\BackEnd-Doctor_Suplinments\DietarySupplements_BusinessLayer\obj\Debug\net8.0\DietaryS.195DC794.Up2Date
+C:\Users\prohy\OneDrive\Desktop\jkj\BackEnd-Doctor_Suplinments\DietarySupplements_BusinessLayer\obj\Debug\net8.0\DietarySupplements_BusinessLayer.dll
+C:\Users\prohy\OneDrive\Desktop\jkj\BackEnd-Doctor_Suplinments\DietarySupplements_BusinessLayer\obj\Debug\net8.0\refint\DietarySupplements_BusinessLayer.dll
+C:\Users\prohy\OneDrive\Desktop\jkj\BackEnd-Doctor_Suplinments\DietarySupplements_BusinessLayer\obj\Debug\net8.0\DietarySupplements_BusinessLayer.pdb
+C:\Users\prohy\OneDrive\Desktop\jkj\BackEnd-Doctor_Suplinments\DietarySupplements_BusinessLayer\obj\Debug\net8.0\ref\DietarySupplements_BusinessLayer.dll
+C:\Users\prohy\OneDrive\Desktop\BackEnd-Doctor_Suplinments\BackEnd-Doctor_Suplinments\DietarySupplements_BusinessLayer\bin\Debug\net8.0\DietarySupplements_BusinessLayer.deps.json
+C:\Users\prohy\OneDrive\Desktop\BackEnd-Doctor_Suplinments\BackEnd-Doctor_Suplinments\DietarySupplements_BusinessLayer\bin\Debug\net8.0\DietarySupplements_BusinessLayer.dll
+C:\Users\prohy\OneDrive\Desktop\BackEnd-Doctor_Suplinments\BackEnd-Doctor_Suplinments\DietarySupplements_BusinessLayer\bin\Debug\net8.0\DietarySupplements_BusinessLayer.pdb
+C:\Users\prohy\OneDrive\Desktop\BackEnd-Doctor_Suplinments\BackEnd-Doctor_Suplinments\DietarySupplements_BusinessLayer\bin\Debug\net8.0\DietarySupplements_DataAccessLayer.dll
+C:\Users\prohy\OneDrive\Desktop\BackEnd-Doctor_Suplinments\BackEnd-Doctor_Suplinments\DietarySupplements_BusinessLayer\bin\Debug\net8.0\DietarySupplements_DataAccessLayer.pdb
+C:\Users\prohy\OneDrive\Desktop\BackEnd-Doctor_Suplinments\BackEnd-Doctor_Suplinments\DietarySupplements_BusinessLayer\obj\Debug\net8.0\DietarySupplements_BusinessLayer.csproj.AssemblyReference.cache
+C:\Users\prohy\OneDrive\Desktop\BackEnd-Doctor_Suplinments\BackEnd-Doctor_Suplinments\DietarySupplements_BusinessLayer\obj\Debug\net8.0\DietarySupplements_BusinessLayer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\prohy\OneDrive\Desktop\BackEnd-Doctor_Suplinments\BackEnd-Doctor_Suplinments\DietarySupplements_BusinessLayer\obj\Debug\net8.0\DietarySupplements_BusinessLayer.AssemblyInfoInputs.cache
+C:\Users\prohy\OneDrive\Desktop\BackEnd-Doctor_Suplinments\BackEnd-Doctor_Suplinments\DietarySupplements_BusinessLayer\obj\Debug\net8.0\DietarySupplements_BusinessLayer.AssemblyInfo.cs
+C:\Users\prohy\OneDrive\Desktop\BackEnd-Doctor_Suplinments\BackEnd-Doctor_Suplinments\DietarySupplements_BusinessLayer\obj\Debug\net8.0\DietarySupplements_BusinessLayer.csproj.CoreCompileInputs.cache
+C:\Users\prohy\OneDrive\Desktop\BackEnd-Doctor_Suplinments\BackEnd-Doctor_Suplinments\DietarySupplements_BusinessLayer\obj\Debug\net8.0\DietaryS.195DC794.Up2Date
+C:\Users\prohy\OneDrive\Desktop\BackEnd-Doctor_Suplinments\BackEnd-Doctor_Suplinments\DietarySupplements_BusinessLayer\obj\Debug\net8.0\DietarySupplements_BusinessLayer.dll
+C:\Users\prohy\OneDrive\Desktop\BackEnd-Doctor_Suplinments\BackEnd-Doctor_Suplinments\DietarySupplements_BusinessLayer\obj\Debug\net8.0\refint\DietarySupplements_BusinessLayer.dll
+C:\Users\prohy\OneDrive\Desktop\BackEnd-Doctor_Suplinments\BackEnd-Doctor_Suplinments\DietarySupplements_BusinessLayer\obj\Debug\net8.0\DietarySupplements_BusinessLayer.pdb
+C:\Users\prohy\OneDrive\Desktop\BackEnd-Doctor_Suplinments\BackEnd-Doctor_Suplinments\DietarySupplements_BusinessLayer\obj\Debug\net8.0\ref\DietarySupplements_BusinessLayer.dll
+C:\Users\prohy\OneDrive\Desktop\E-commerceProject\BackEnd-Doctor_Suplinments\BackEnd-Doctor_Suplinments\DietarySupplements_BusinessLayer\bin\Debug\net8.0\DietarySupplements_BusinessLayer.deps.json
+C:\Users\prohy\OneDrive\Desktop\E-commerceProject\BackEnd-Doctor_Suplinments\BackEnd-Doctor_Suplinments\DietarySupplements_BusinessLayer\bin\Debug\net8.0\DietarySupplements_BusinessLayer.dll
+C:\Users\prohy\OneDrive\Desktop\E-commerceProject\BackEnd-Doctor_Suplinments\BackEnd-Doctor_Suplinments\DietarySupplements_BusinessLayer\bin\Debug\net8.0\DietarySupplements_BusinessLayer.pdb
+C:\Users\prohy\OneDrive\Desktop\E-commerceProject\BackEnd-Doctor_Suplinments\BackEnd-Doctor_Suplinments\DietarySupplements_BusinessLayer\bin\Debug\net8.0\DietarySupplements_DataAccessLayer.dll
+C:\Users\prohy\OneDrive\Desktop\E-commerceProject\BackEnd-Doctor_Suplinments\BackEnd-Doctor_Suplinments\DietarySupplements_BusinessLayer\bin\Debug\net8.0\DietarySupplements_DataAccessLayer.pdb
+C:\Users\prohy\OneDrive\Desktop\E-commerceProject\BackEnd-Doctor_Suplinments\BackEnd-Doctor_Suplinments\DietarySupplements_BusinessLayer\obj\Debug\net8.0\DietarySupplements_BusinessLayer.csproj.AssemblyReference.cache
+C:\Users\prohy\OneDrive\Desktop\E-commerceProject\BackEnd-Doctor_Suplinments\BackEnd-Doctor_Suplinments\DietarySupplements_BusinessLayer\obj\Debug\net8.0\DietarySupplements_BusinessLayer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\prohy\OneDrive\Desktop\E-commerceProject\BackEnd-Doctor_Suplinments\BackEnd-Doctor_Suplinments\DietarySupplements_BusinessLayer\obj\Debug\net8.0\DietarySupplements_BusinessLayer.AssemblyInfoInputs.cache
+C:\Users\prohy\OneDrive\Desktop\E-commerceProject\BackEnd-Doctor_Suplinments\BackEnd-Doctor_Suplinments\DietarySupplements_BusinessLayer\obj\Debug\net8.0\DietarySupplements_BusinessLayer.AssemblyInfo.cs
+C:\Users\prohy\OneDrive\Desktop\E-commerceProject\BackEnd-Doctor_Suplinments\BackEnd-Doctor_Suplinments\DietarySupplements_BusinessLayer\obj\Debug\net8.0\DietarySupplements_BusinessLayer.csproj.CoreCompileInputs.cache
+C:\Users\prohy\OneDrive\Desktop\E-commerceProject\BackEnd-Doctor_Suplinments\BackEnd-Doctor_Suplinments\DietarySupplements_BusinessLayer\obj\Debug\net8.0\DietaryS.195DC794.Up2Date
+C:\Users\prohy\OneDrive\Desktop\E-commerceProject\BackEnd-Doctor_Suplinments\BackEnd-Doctor_Suplinments\DietarySupplements_BusinessLayer\obj\Debug\net8.0\DietarySupplements_BusinessLayer.dll
+C:\Users\prohy\OneDrive\Desktop\E-commerceProject\BackEnd-Doctor_Suplinments\BackEnd-Doctor_Suplinments\DietarySupplements_BusinessLayer\obj\Debug\net8.0\refint\DietarySupplements_BusinessLayer.dll
+C:\Users\prohy\OneDrive\Desktop\E-commerceProject\BackEnd-Doctor_Suplinments\BackEnd-Doctor_Suplinments\DietarySupplements_BusinessLayer\obj\Debug\net8.0\DietarySupplements_BusinessLayer.pdb
+C:\Users\prohy\OneDrive\Desktop\E-commerceProject\BackEnd-Doctor_Suplinments\BackEnd-Doctor_Suplinments\DietarySupplements_BusinessLayer\obj\Debug\net8.0\ref\DietarySupplements_BusinessLayer.dll
+C:\Users\prohy\OneDrive\Desktop\DrSupliments_updated_6Desc\BackEnd-Doctor_Suplinments\BackEnd-Doctor_Suplinments\DietarySupplements_BusinessLayer\bin\Debug\net8.0\DietarySupplements_BusinessLayer.deps.json
+C:\Users\prohy\OneDrive\Desktop\DrSupliments_updated_6Desc\BackEnd-Doctor_Suplinments\BackEnd-Doctor_Suplinments\DietarySupplements_BusinessLayer\bin\Debug\net8.0\DietarySupplements_BusinessLayer.dll
+C:\Users\prohy\OneDrive\Desktop\DrSupliments_updated_6Desc\BackEnd-Doctor_Suplinments\BackEnd-Doctor_Suplinments\DietarySupplements_BusinessLayer\bin\Debug\net8.0\DietarySupplements_BusinessLayer.pdb
+C:\Users\prohy\OneDrive\Desktop\DrSupliments_updated_6Desc\BackEnd-Doctor_Suplinments\BackEnd-Doctor_Suplinments\DietarySupplements_BusinessLayer\bin\Debug\net8.0\DietarySupplements_DataAccessLayer.dll
+C:\Users\prohy\OneDrive\Desktop\DrSupliments_updated_6Desc\BackEnd-Doctor_Suplinments\BackEnd-Doctor_Suplinments\DietarySupplements_BusinessLayer\bin\Debug\net8.0\DietarySupplements_DataAccessLayer.pdb
+C:\Users\prohy\OneDrive\Desktop\DrSupliments_updated_6Desc\BackEnd-Doctor_Suplinments\BackEnd-Doctor_Suplinments\DietarySupplements_BusinessLayer\obj\Debug\net8.0\DietarySupplements_BusinessLayer.csproj.AssemblyReference.cache
+C:\Users\prohy\OneDrive\Desktop\DrSupliments_updated_6Desc\BackEnd-Doctor_Suplinments\BackEnd-Doctor_Suplinments\DietarySupplements_BusinessLayer\obj\Debug\net8.0\DietarySupplements_BusinessLayer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\prohy\OneDrive\Desktop\DrSupliments_updated_6Desc\BackEnd-Doctor_Suplinments\BackEnd-Doctor_Suplinments\DietarySupplements_BusinessLayer\obj\Debug\net8.0\DietarySupplements_BusinessLayer.AssemblyInfoInputs.cache
+C:\Users\prohy\OneDrive\Desktop\DrSupliments_updated_6Desc\BackEnd-Doctor_Suplinments\BackEnd-Doctor_Suplinments\DietarySupplements_BusinessLayer\obj\Debug\net8.0\DietarySupplements_BusinessLayer.AssemblyInfo.cs
+C:\Users\prohy\OneDrive\Desktop\DrSupliments_updated_6Desc\BackEnd-Doctor_Suplinments\BackEnd-Doctor_Suplinments\DietarySupplements_BusinessLayer\obj\Debug\net8.0\DietarySupplements_BusinessLayer.csproj.CoreCompileInputs.cache
+C:\Users\prohy\OneDrive\Desktop\DrSupliments_updated_6Desc\BackEnd-Doctor_Suplinments\BackEnd-Doctor_Suplinments\DietarySupplements_BusinessLayer\obj\Debug\net8.0\DietaryS.195DC794.Up2Date
+C:\Users\prohy\OneDrive\Desktop\DrSupliments_updated_6Desc\BackEnd-Doctor_Suplinments\BackEnd-Doctor_Suplinments\DietarySupplements_BusinessLayer\obj\Debug\net8.0\DietarySupplements_BusinessLayer.dll
+C:\Users\prohy\OneDrive\Desktop\DrSupliments_updated_6Desc\BackEnd-Doctor_Suplinments\BackEnd-Doctor_Suplinments\DietarySupplements_BusinessLayer\obj\Debug\net8.0\refint\DietarySupplements_BusinessLayer.dll
+C:\Users\prohy\OneDrive\Desktop\DrSupliments_updated_6Desc\BackEnd-Doctor_Suplinments\BackEnd-Doctor_Suplinments\DietarySupplements_BusinessLayer\obj\Debug\net8.0\DietarySupplements_BusinessLayer.pdb
+C:\Users\prohy\OneDrive\Desktop\DrSupliments_updated_6Desc\BackEnd-Doctor_Suplinments\BackEnd-Doctor_Suplinments\DietarySupplements_BusinessLayer\obj\Debug\net8.0\ref\DietarySupplements_BusinessLayer.dll
